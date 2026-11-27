@@ -178,7 +178,7 @@ public class King extends Entity {
         try {
 
             kingDownSheet = ImageIO.read(Soldier.class.getResource("/King/king_down.png"));
-            kingUpSheet = ImageIO.read(Soldier.class.getResource("/King/king_up.png"));
+            kingUpSheet = ImageIO.read(Soldier.class.getResource("/King/King_up.png"));
             kingAttackSheet = ImageIO.read(Soldier.class.getResource("/King/king_attack.png"));
             for (int i = 0; i < 2; i++) {
                 kingDownWalk[i] = kingDownSheet.getSubimage(0, i * 32, 32, 32);
